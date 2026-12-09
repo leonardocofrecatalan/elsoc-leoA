@@ -99,3 +99,6 @@ Para repetir este informe en otro computador: abrir `TallerELSOC.Rproj`, ejecuta
 #| label: sesion
 sessionInfo()
 ```
+## 6. Repetido en otro computador
+
+ESCRIBA AQUÍ (3 a 5 líneas): quién repitió este informe, en qué sistema operativo y con qué versión de R (están en la sección 5), si obtuvo los mismos porcentajes que la página publicada y qué tuvo que hacer para lograrlo.
